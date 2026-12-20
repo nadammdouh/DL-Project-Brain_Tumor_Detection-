@@ -356,8 +356,8 @@ After selecting the best configuration using validation performance, the optimiz
 ### 1. Clone the Repository
 
 ```bash
-git clone REPO_URL
-cd REPO_NAME
+git clone https://github.com/nadammdouh/DL-Project-Brain_Tumor_Detection.git
+cd DL-Project-Brain_Tumor_Detection
 ```
 
 ### 2. Install Dependencies
@@ -414,7 +414,9 @@ The results demonstrate promising performance on the evaluated dataset.
 <p align="center">
 &#x20; <b> Deep Learning | CNN </b>
 </p>
-
+<p align="center">
+&#x20; 💡 Feel free to explore, use, and contribute to this project!
+</p>
 
 
 <p align="center">
